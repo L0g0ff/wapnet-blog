@@ -39,3 +39,16 @@
     @keyframes read-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   }
 }
+
+/* Author box under every post. */
+.author-promo {
+  margin-top: 2.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--code-bg);
+  font-size: .95rem;
+}
+.author-promo p { margin: 0; }
+.author-promo a { color: var(--accent); white-space: nowrap; }
+.author-promo .author-promo-beer { margin-top: .5rem; color: var(--secondary); }

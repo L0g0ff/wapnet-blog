@@ -1,0 +1,14 @@
+{{- /* Small "about me" box under every post: who I am, links, and a beer. */ -}}
+{{- if and .IsPage (eq .Section "posts") }}
+<aside class="author-promo">
+  <p><strong>Written by Thomas Faddegon.</strong> I blog what cost me an evening, so it doesn't cost you one.
+    I work on hospital infrastructure at <a href="https://infield-ict.nl/" target="_blank" rel="noopener">Infield ICT</a>
+    (<a href="https://co-one.com/" target="_blank" rel="noopener">co-one</a>), run
+    <a href="https://re-scan.nl" target="_blank" rel="noopener">Re-Scan Monitor Solutions</a> for PRTG, and spend my free time on
+    <a href="https://www.kompassos.nl/" target="_blank" rel="noopener">KompassOS</a>, an open source Linux desktop.
+    Find me on <a href="https://github.com/L0g0ff" target="_blank" rel="noopener">GitHub</a> and
+    <a href="https://www.linkedin.com/in/thomas-faddegon/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  <p class="author-promo-beer">Did this save you an evening?
+    <a href="https://www.paypal.com/paypalme/l0g0ffpay" target="_blank" rel="noopener">🍺 Buy me a beer via PayPal</a></p>
+</aside>
+{{- end }}

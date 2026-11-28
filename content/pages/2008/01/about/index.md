@@ -20,6 +20,8 @@ Hi, I'm Thomas. I've been writing on this blog since 2008, mostly about the thin
 
 I'm a Managed Services Specialist (Infrastructure) at [Infield ICT](https://infield-ict.nl/), part of [co-one](https://co-one.com/). I mostly work for hospitals, where systems simply can't go down. That means keeping their infrastructure running: Linux and Windows servers, hybrid cloud, networks, CI/CD pipelines and monitoring. Lots of troubleshooting, and making processes a bit more boring in the good way.
 
+_This is my personal blog: the opinions here are my own, not those of Infield ICT or co-one._
+
 **Side Business: Re-Scan Monitor Solutions**
 
 Next to that I run [Re-Scan Monitor Solutions](https://www.re-scan.nl/): PRTG consultancy, managed PRTG hosting and training. The goal is simple: your monitoring should spot a problem before your customers do. I like teaching teams to build their own sensors and dashboards, and lately I'm also looking hard at open source monitoring like Zabbix.

@@ -53,3 +53,9 @@ menu:
     - name: Search
       url: search/
       weight: 30
+    - name: GitHub
+      url: https://github.com/L0g0ff
+      weight: 40
+    - name: Re-Scan
+      url: https://re-scan.nl
+      weight: 50
